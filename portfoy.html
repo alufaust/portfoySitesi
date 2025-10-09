@@ -88,6 +88,78 @@
         margin-bottom: 30px;
     }
 
+    .contact h1 {
+        color: mediumseagreen;
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+        margin-top: 80px;
+        font-size: 50px;
+    }
+
+    .contact h2 {
+        color: tomato;
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+    }
+
+    .contact h3 {
+        color: white;
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+        margin-top: 40px;
+    }
+
+    .contact-box {
+        text-align: center;
+    }
+
+    .contact-contents input,
+    .contact-contents textarea {
+        width: 100%;
+        max-width: 500px;
+        margin: 10px 0;
+        padding: 12px 15px;
+        border-radius: 8px;
+        border: 1px solid slateblue;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 16px;
+        background-color: #111;
+        color: white;
+        outline: none;
+        box-sizing: border-box;
+        transition: all 0.3 ease;
+    }
+
+    .contact-contents input:focus,
+    .contact-contents textarea:focus {
+        border-color: slateblue;
+        box-shadow: 0 0 10px slateblue;
+    }
+
+    .contact-contents textarea {
+        min-height: 200px;
+        resize: none;
+    }
+
+    .contact-contents .send {
+        display: inline-block;
+        background-color: mediumseagreen;
+        color: white;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 16px;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-top: 10px;
+        transition: background-color 0.4s ease, color 0.4s ease;
+    }
+
+    .contact-contents .send:hover {
+        background-color: white;
+        color: mediumseagreen;
+    }
+
     footer {
         text-align: center;
         color: white;
@@ -98,6 +170,10 @@
 
     footer a {
         text-decoration: none;
+    }
+
+    .follow {
+        color: tomato;
     }
 
     .social-icon {
@@ -156,7 +232,7 @@ Through this portfolio, I aim to share all my projects — big or small — as p
                     <h3>Fill out the project request form below and let's get started!</h3>
                     <input type="text" placeholder="First Name">
                     <input type="text" placeholder="Last Name">
-                    <input type="text" placeholder="Email">
+                    <input type="email" placeholder="Email">
                     <input type="text" placeholder="Phone">
                     <textarea placeholder="Tell me about your project"></textarea>
                     <button class="send">Send</button>
@@ -165,8 +241,8 @@ Through this portfolio, I aim to share all my projects — big or small — as p
         </div>
 
         <footer>
-            <p>
-                Follow me
+            <p class="follow">
+                Follow me!
 
                 <a href="https://github.com/alufaust" target="_blank">
                 <img src="github-mark-white.png" alt="GitHub" class="social-icon">
