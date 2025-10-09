@@ -7,13 +7,14 @@
   <style>
     html {
         scroll-behavior: smooth;
+        background-color: black;
     }
 
     header {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        padding: 10px 20px;      
+        padding: 10px 20px;     
     }
     
     .baslik {
@@ -27,13 +28,13 @@
 
     .kisayollar a {
         text-decoration: none;
-        color: black;
+        color: white;
         font-family: 'Courier New', Courier, monospace;
         margin-right: 30px;
     }
 
     .about {
-        color: black;
+        color: white;
         font-family: 'Courier New', Courier, monospace;
         text-align: center;
     }
@@ -52,11 +53,39 @@
 
     .portfolio {
         font-family: 'Courier New', Courier, monospace;
-
+        text-align: center;
+        color: white;
     }
 
     .portfolio h1 {
         color: mediumseagreen;
+        margin-top: 80px;
+        font-size: 50px;
+    }
+
+    .portfolio h3 {
+        color: tomato;
+        font-size: 30px;
+    }
+
+    .portfolio a {
+        text-decoration: none;
+        color: slateblue;
+        border: 1px solid slateblue;
+        padding: 8px 10px;
+        border-radius: 10px;
+        box-shadow: 0 0 5px;
+        display: inline-block;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .portfolio a:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 15px slateblue;
+    }
+
+    .portfolio-card p {
+        margin-bottom: 30px;
     }
     
   </style>
@@ -65,7 +94,6 @@
     <header>
         <h1 class="baslik">HALDES</h1>
         <div class="kisayollar">
-            <a href="#about">About</a>
             <a href="#portfolio">Portfolio</a>
             <a href="#contact">Contact</a>
         </div>
