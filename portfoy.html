@@ -3,32 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <title>Portföy</title>
-  <link rel="preload" href="/fonts/junicode-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
+    html {
+        scroll-behavior: smooth;
+    }
 
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;        
+    }
+    
+    .baslik {
+        font-family: 'Courier New', Courier, monospace;
+        text-align: left;
+        margin-left: 20px;
+        font-size: 40px;
+        color: black;
+        letter-spacing: 3px;
+    }
+
+    .kisayollar a {
+        text-decoration: none;
+        color: black;
+        font-family: 'Courier New', Courier, monospace;
+        margin-right: 30px;
+    }
+
+    
   </style>
 </head>
 <body>
     <header>
-        <div class="baslik"><h1>HALDES</h1></div>
+        <h1 class="baslik">HALDES</h1>
         <div class="kisayollar">
-            <a href="about">About</a>
-            <a href="portfolio">Portfolio</a>
-            <a href="contact">Contact</a>
+            <a href="#about">About</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
         </div>
     </header>
 
     <main>
-        <div class="aciklama">
-            <h1>Hello👋 I'm Halit. A Web Designer based in Turkey. </h1>
-        </div>
+        
 
-        <div class="about">
+        <div id="about" class="about">
+            <h1>Hello👋 I'm Halit. A Web Designer based in Turkey. </h1>
             <p>Since September 2024, I have been focusing on improving my skills in front-end development while preparing for the Software Engineering program at Fontys University.
 Through this portfolio, I aim to share all my projects — big or small — as part of my learning journey. My goal is to grow step by step and let you explore my progress along the way.</p>
         </div>
 
-        <div class="portfolio">
+        <div id="portfolio" class="portfolio">
             <h1>My Projects</h1>
             <div class="portfolio-card">
                 <h3>Project 1</h3>
@@ -50,7 +76,7 @@ Through this portfolio, I aim to share all my projects — big or small — as p
             </div>
         </div>
 
-        <div class="contact">
+        <div id="contact" class="contact">
             <div class="contact-box">
                 <div class="contact-contents">
                     <h1>Contact Me</h1>
