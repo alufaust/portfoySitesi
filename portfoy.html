@@ -31,6 +31,11 @@
         color: white;
         font-family: 'Courier New', Courier, monospace;
         margin-right: 30px;
+        transition: color 0.5s ease;
+    }
+
+    .kisayollar a:hover {
+        color: tomato;
     }
 
     .about {
@@ -113,11 +118,17 @@
         text-align: center;
     }
 
-    .contact-contents input,
-    .contact-contents textarea {
-        width: 100%;
-        max-width: 500px;
-        margin: 10px 0;
+    .input-row {
+        display: flex;
+        justify-content: center;
+        max-width: 520px;
+        margin: 0 auto;
+    }
+
+    .input-row input {
+        width: 50%;
+        max-width: 250px;
+        margin: 10px 10px;
         padding: 12px 15px;
         border-radius: 8px;
         border: 1px solid slateblue;
@@ -139,6 +150,19 @@
     .contact-contents textarea {
         min-height: 200px;
         resize: none;
+        width: 100%;
+        max-width: 520px;
+        margin: 10px auto;
+        padding: 12px 15px;
+        border-radius: 8px;
+        border: 1px solid slateblue;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 16px;
+        background-color: #111;
+        color: white;
+        outline: none;
+        box-sizing: border-box;
+        display: block;
     }
 
     .contact-contents .send {
@@ -152,8 +176,8 @@
         border-radius: 8px;
         cursor: pointer;
         margin-top: 10px;
-        transition: background-color 0.4s ease, color 0.4s ease;
-    }
+        transition: background-color 0.5s ease, color 0.5s ease;
+    } 
 
     .contact-contents .send:hover {
         background-color: white;
@@ -230,11 +254,18 @@ Through this portfolio, I aim to share all my projects — big or small — as p
                     <h1>Contact Me</h1>
                     <h2>Do you want to work with me?</h2>
                     <h3>Fill out the project request form below and let's get started!</h3>
-                    <input type="text" placeholder="First Name">
-                    <input type="text" placeholder="Last Name">
-                    <input type="email" placeholder="Email">
-                    <input type="text" placeholder="Phone">
-                    <textarea placeholder="Tell me about your project"></textarea>
+                    
+                    <div class="input-row">
+                        <input type="text" placeholder="First Name">
+                        <input type="text" placeholder="Last Name">
+                    </div>
+
+                    <div class="input-row">
+                        <input type="email" placeholder="Email">
+                        <input type="text" placeholder="Phone">
+                    </div>
+
+                    <textarea placeholder="Tell me about your project!"></textarea>
                     <button class="send">Send</button>
                 </div>
             </div>
