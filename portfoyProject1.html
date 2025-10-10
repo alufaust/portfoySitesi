@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="TR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HALDES Project 1</title>
+</head>
+<style>
+    html {
+        scroll-behavior: smooth;
+        background-color: black;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;     
+    }
+    
+    .baslik {
+        font-family: 'Courier New', Courier, monospace;
+        text-align: left;
+        margin-left: 20px;
+        font-size: 40px;
+        color: slateblue;
+        letter-spacing: 3px;
+    }
+
+    .baslik a {
+        text-decoration: none;
+        color: inherit;
+        transition: color 0.5s ease;
+    }
+
+    .baslik a:hover {
+        color:tomato
+    }
+
+    .kisayollar a {
+        text-decoration: none;
+        color: white;
+        font-family: 'Courier New', Courier, monospace;
+        margin-right: 30px;
+        transition: color 0.5s ease;
+    }
+
+    .kisayollar a:hover {
+        color: tomato;
+    }
+
+    .portfolio {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .project-title {
+        margin-bottom: 40px;
+    }
+
+    .portfolio h1 {
+        color: tomato;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 60px;
+        margin: 0;
+    }
+
+    .portfolio h2 {
+        color: mediumseagreen;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 30px;
+        margin-top: 10px;
+    }
+
+    .image-gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        max-width: 1000px;
+        width: 100%;
+    }
+
+    .image-gallery img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+        object-fit: cover;
+    }
+
+    .contact h1 {
+        color: mediumseagreen;
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+        margin-top: 80px;
+        font-size: 50px;
+    }
+
+    .contact h2 {
+        color: tomato;
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+    }
+
+    .contact h3 {
+        color: white;
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+        margin-top: 40px;
+    }
+
+    .contact-box {
+        text-align: center;
+    }
+
+    .input-row {
+        display: flex;
+        justify-content: center;
+        max-width: 520px;
+        margin: 0 auto;
+    }
+
+    .input-row input {
+        width: 50%;
+        max-width: 250px;
+        margin: 10px 10px;
+        padding: 12px 15px;
+        border-radius: 8px;
+        border: 1px solid slateblue;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 16px;
+        background-color: #111;
+        color: white;
+        outline: none;
+        box-sizing: border-box;
+        transition: all 0.3 ease;
+    }
+
+    .contact-contents input:focus,
+    .contact-contents textarea:focus {
+        border-color: slateblue;
+        box-shadow: 0 0 10px slateblue;
+    }
+
+    .contact-contents textarea {
+        min-height: 200px;
+        resize: none;
+        width: 100%;
+        max-width: 520px;
+        margin: 10px auto;
+        padding: 12px 15px;
+        border-radius: 8px;
+        border: 1px solid slateblue;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 16px;
+        background-color: #111;
+        color: white;
+        outline: none;
+        box-sizing: border-box;
+        display: block;
+    }
+
+    .contact-contents .send {
+        display: inline-block;
+        background-color: mediumseagreen;
+        color: white;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 16px;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-top: 10px;
+        transition: background-color 0.5s ease, color 0.5s ease;
+    } 
+
+    .contact-contents .send:hover {
+        background-color: white;
+        color: mediumseagreen;
+    }
+
+    footer {
+        text-align: center;
+        color: white;
+        font-family: 'Courier New', Courier, monospace;
+        justify-content: space-between;
+        margin-top: 50px;
+    }
+
+    footer a {
+        text-decoration: none;
+    }
+
+    .follow {
+        color: tomato;
+    }
+
+    .social-icon {
+        width: 25px;
+        vertical-align: middle;
+        margin-left: 8px;
+    }
+</style>
+<body>
+
+    <header>
+        <h1 class="baslik"><a href=portfoy.html>HALDES</h1></a>
+        <div class="kisayollar">
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </div>
+        </header>
+
+    <main>
+        <div id="portfolio" class="portfolio">
+            <div class="project-title">
+                <h1>Project 1</h1>
+                <h2>WAVE FSHN</h2>
+            </div>
+
+            <div class="image-gallery">
+                <img src="127.0.0.1_3000_HALITWEB_satissitesi_satissitesi.html.png" alt="Wave Fashion">
+                <img src="127.0.0.1_3000_HALITWEB_satissitesi_satissitesiuye.html.png" alt="Wave Fashion Üye Kayıt">
+                <img src="127.0.0.1_3000_HALITWEB_satissitesi_satissitesiiletisim.html.png" alt="Wave Fashion İletişim">
+                <img src="127.0.0.1_3000_HALITWEB_satissitesi_satissitesihakkimizda.html.png" alt="Wave Fashion Hakkımızda">
+            </div>
+        </div>
+
+        <div id="contact" class="contact">
+            <div class="contact-box">
+                <div class="contact-contents">
+                    <h1>Contact Me</h1>
+                    <h2>Do you want to work with me?</h2>
+                    <h3>Fill out the project request form below and let's get started!</h3>
+                    
+                    <div class="input-row">
+                        <input type="text" placeholder="First Name">
+                        <input type="text" placeholder="Last Name">
+                    </div>
+
+                    <div class="input-row">
+                        <input type="email" placeholder="Email">
+                        <input type="text" placeholder="Phone">
+                    </div>
+
+                    <textarea placeholder="Tell me about your project!"></textarea>
+                    <button class="send">Send</button>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p class="follow">
+                Follow me!
+
+                <a href="https://github.com/alufaust" target="_blank">
+                <img src="github-mark-white.png" alt="GitHub" class="social-icon">
+                </a>
+
+                <a href="https://www.linkedin.com/in/halit-topal-a70524374" target="_blank">
+                <img src="LI-In-Bug.png" alt="LinkedIn" class="social-icon">
+                </a>
+            </p>
+            <p>© 2025 HALDES. All rights reserved.</p>
+        </footer>
+    </main>
+</body>
+</html>

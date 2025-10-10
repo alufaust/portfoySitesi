@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
-  <title>Portföy</title>
+  <title>HALDES Portfolio</title>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     html {
@@ -14,7 +14,7 @@
         display: flex;
         justify-content: space-between;
         align-items: center;
-        padding: 10px 20px;     
+        padding: 10px 20px;   
     }
     
     .baslik {
@@ -24,6 +24,16 @@
         font-size: 40px;
         color: slateblue;
         letter-spacing: 3px;
+    }
+
+    .baslik a {
+        text-decoration: none;
+        color: inherit;
+        transition: color 0.5s ease;
+    }
+
+    .baslik a:hover {
+        color: tomato;
     }
 
     .kisayollar a {
@@ -91,6 +101,11 @@
 
     .portfolio-card p {
         margin-bottom: 30px;
+    }
+
+    .portfolio-card img {
+        max-width: 500px;
+        border-radius: 10px;
     }
 
     .contact h1 {
@@ -210,7 +225,7 @@
 </head>
 <body>
     <header>
-        <h1 class="baslik">HALDES</h1>
+        <h1 class="baslik"><a href="portfoy.html">HALDES</a></h1>
         <div class="kisayollar">
             <a href="#portfolio">Portfolio</a>
             <a href="#contact">Contact</a>
@@ -230,16 +245,21 @@ Through this portfolio, I aim to share all my projects — big or small — as p
             <h1>My Projects</h1>
             <div class="portfolio-card">
                 <h3>Project 1</h3>
-                <img src="project1.jpg" alt="Project 1">
-                <p>A short description of Project 1.</p>
-                <a href="#" target="_blank">View Project</a>
+                <img src="127.0.0.1_3000_HALITWEB_satissitesi_satissitesi.html.png" alt="Project 1">
+                <p>İlk çalışmam olan <span style="color: tomato;">WAVE FSHN</span> adlı giyim mağazası başlıklı web sayfası tasarımım.</p>
+                <a href="portfoyProject1.html">View Project</a>
             </div>
+            <br>
+            <hr style="border: none; height: 2px; background-color: #111;">
             <div class="portfolio-card">
                 <h3>Project 2</h3>
                 <img src="project2.jpg" alt="Project 2">
                 <p>A short description of Project 2.</p>
                 <a href="#" target="_blank">View Project</a>
             </div>
+            <br>
+            <hr style="border: none; height: 2px; background-color: #111;">
+            <div class="portfolio-card">
             <div class="portfolio-card">
                 <h3>Project 3</h3>
                 <img src="project3.jpg" alt="Project 3">
